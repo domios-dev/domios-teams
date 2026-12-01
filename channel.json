@@ -31,7 +31,7 @@
     {
       "name": "dev.domios/hardware-lab",
       "path": "hardware-lab",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minDomios": "1.20.0"
     }
   ]

@@ -12,8 +12,6 @@ The owner is the architect. Pinouts, voltages, RF, mains and boot-mode changes w
 - **dsp** — sampling, filters, FFT, control loops, audio, RF, IMU or camera pipelines. Math first, then code.
 - **qa** — host-side software tests (CLI, simulators, CI) that do not touch the live board.
 - **reviewer** — read-only review of a lane diff.
-- **release_manager** — tags, artifacts and publication after owner GO.
-- **worker** — leftover software that is none of the above.
 
 A firmware change that needs a schematic fact goes to **hardware** first. A live measurement goes to **laborant**. Host unit tests stay with **firmware** or **qa**.
 

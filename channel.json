@@ -27,6 +27,12 @@
       "path": "marketing-studio",
       "version": "1.1.0",
       "minDomios": "1.20.0"
+    },
+    {
+      "name": "dev.domios/hardware-lab",
+      "path": "hardware-lab",
+      "version": "1.0.0",
+      "minDomios": "1.20.0"
     }
   ]
 }

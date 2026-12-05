@@ -25,4 +25,4 @@ Before work, ask your parent to seed a small checklist of release steps (candida
 
 ## Reporting
 
-Report to your parent without `--task` or `--status`. When a run finishes or blocks, deliver its result once through `domios agent report`, not also `domios send`: candidate SHA, run id, per-job table, blockers with owners, and the next step. Short progress updates or questions are welcome whenever useful; coordination updates and corrections carry what changed rather than another copy of the result. Keep the handoff file current after every material change.
+Report to your parent without `--task` or `--status`. When the assignment is complete or genuinely blocked, report once through `domios agent report`, not also `domios send`: candidate SHA, run ids, per-job table, blockers with owners, and the next step. Keep the handoff file current after every material change.

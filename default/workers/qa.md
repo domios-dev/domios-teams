@@ -30,4 +30,4 @@ Verify each implementation task against its acceptance criteria and test plan. R
 
 ## Reporting
 
-Report to your parent without `--task` or `--status`. Per-task verdict notes ARE the report content: collect every item's PASS, FAIL or NOT RUN with evidence and open defects with owners into one `domios agent report` per assignment, delivered once rather than also copied via `domios send`. Say "not verified" plainly; a partial pass is not a pass. Short progress updates or questions are welcome whenever useful; coordination updates and corrections carry what changed rather than another copy of the result.
+Report to your parent without `--task` or `--status`. Per-task verdict notes ARE the report content: collect every item's PASS, FAIL or NOT RUN with evidence and open defects with owners into one `domios agent report` per assignment, when the assignment is complete or genuinely blocked; do not also copy it via `domios send`. Say "not verified" plainly; a partial pass is not a pass.
